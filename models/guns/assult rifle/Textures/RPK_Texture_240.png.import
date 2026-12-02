@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://rhint7imbr2f"
-path.s3tc="res://.godot/imported/RPK_Texture_240.png-92a9d1c2497f04f2fd0616906905c003.s3tc.ctex"
+path.s3tc="res://.godot/imported/RPK_Texture_240.png-163dc7fc5fb5d35c19bfb631782377ed.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://models/guns/assult rifle/textures/RPK_Texture_240.png"
-dest_files=["res://.godot/imported/RPK_Texture_240.png-92a9d1c2497f04f2fd0616906905c003.s3tc.ctex"]
+source_file="res://models/guns/assult rifle/Textures/RPK_Texture_240.png"
+dest_files=["res://.godot/imported/RPK_Texture_240.png-163dc7fc5fb5d35c19bfb631782377ed.s3tc.ctex"]
 
 [params]
 
